@@ -1,0 +1,7 @@
+This file contains the git command which we are using day to day works.
+Git Installation
+
+commands:
+git init
+git clone "https://github.com/Gotoman12/git-repo.git"
+git remote add origin "https://github.com/Gotoman12/git-repo.git"
